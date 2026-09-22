@@ -2,8 +2,9 @@ import type { NextPage } from 'next';
 import Head from 'next/head';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Linkedin, Send, Users, Info, Code, UsersRound, Calendar, Lightbulb, Handshake, FileText, Mic, Shield, Mail, MapPin, ArrowRight, Ticket } from 'lucide-react';
+import { Linkedin, Send, Users, Info, Code, UsersRound, Calendar, Lightbulb, Handshake, FileText, Mic, Shield, Mail, MapPin, ArrowRight, Ticket, Clock } from 'lucide-react';
 import { OG_IMAGE, OG_IMAGE_ALT, OG_IMAGE_HEIGHT, OG_IMAGE_TYPE, OG_IMAGE_WIDTH, OG_LOGO } from '../data/site';
+import { events, getUpcomingEvents } from '../data/events';
 
 interface LinkCardProps {
   href: string;
@@ -30,6 +31,16 @@ const LinkCard: React.FC<LinkCardProps> = ({ href, title, description, Icon, isE
 const AzureMeetupPuglia: NextPage = () => {
   const siteUrl = "https://azure-meetup-puglia.github.io/";
   const imageUrl = "https://secure.meetupstatic.com/photos/event/c/4/f/d/clean_527690429.webp";
+
+  const upcomingEvents = getUpcomingEvents(events);
+  const nextEvent = upcomingEvents[0];
+
+  const formatDate = (date: Date) => date.toLocaleDateString('it-IT', {
+    weekday: 'long',
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric'
+  });
 
   const communityLinks = [
     {
@@ -196,7 +207,7 @@ const AzureMeetupPuglia: NextPage = () => {
         {/* Next Event Banner */}
         <section className="max-w-6xl mx-auto mb-16 px-4">
           <Link
-            href="/global-azure-puglia"
+            href="/events"
             className="group block relative overflow-hidden rounded-2xl bg-gradient-to-r from-blue-900 via-purple-900 to-blue-900 border border-blue-700/50 shadow-lg hover:shadow-blue-900/50 transition-all duration-300 hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-offset-2 focus:ring-offset-gray-900"
           >
             <div className="absolute inset-0 bg-gradient-to-r from-blue-600/10 to-purple-600/10 group-hover:from-blue-600/20 group-hover:to-purple-600/20 transition-colors"></div>
@@ -204,28 +215,39 @@ const AzureMeetupPuglia: NextPage = () => {
               <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
                 <div className="flex-1">
                   <span className="inline-block px-3 py-1 bg-green-600/80 text-white text-xs font-semibold rounded-full mb-3 uppercase tracking-wider">
-                    Evento Concluso · Grazie!
+                    {nextEvent ? 'Prossimo Evento' : 'Eventi'}
                   </span>
-                  <h2 className="text-2xl md:text-3xl font-bold text-white mb-3 group-hover:text-blue-100 transition-colors">
-                    Global Azure Puglia 2026
-                  </h2>
-                  <p className="text-gray-200 mb-3 max-w-2xl">
-                    Grazie a tutte e tutti! Speaker, sponsor, partecipanti e volontari: avete reso speciale la prima edizione di Global Azure in Puglia. È stata una giornata intensa di tecnologia, confronto e community.
-                  </p>
-                  <div className="flex flex-wrap gap-4 text-sm text-gray-300">
-                    <span className="flex items-center gap-1.5">
-                      <Calendar className="w-4 h-4 text-blue-400" aria-hidden="true" />
-                      17 Aprile 2026
-                    </span>
-                    <span className="flex items-center gap-1.5">
-                      <MapPin className="w-4 h-4 text-green-400" aria-hidden="true" />
-                      Bari
-                    </span>
-                  </div>
+                  {nextEvent ? (
+                    <>
+                      <h2 className="text-2xl md:text-3xl font-bold text-white mb-3 group-hover:text-blue-100 transition-colors">
+                        {nextEvent.name}
+                      </h2>
+                      <div className="flex flex-wrap gap-4 text-sm text-gray-300">
+                        <span className="flex items-center gap-1.5">
+                          <Calendar className="w-4 h-4 text-blue-400" aria-hidden="true" />
+                          {formatDate(new Date(nextEvent.startDate))}
+                        </span>
+                        <span className="flex items-center gap-1.5">
+                          <Clock className="w-4 h-4 text-blue-400" aria-hidden="true" />
+                          {new Date(nextEvent.startDate).toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' })}
+                        </span>
+                        {nextEvent.location.name && (
+                          <span className="flex items-center gap-1.5">
+                            <MapPin className="w-4 h-4 text-green-400" aria-hidden="true" />
+                            {nextEvent.location.name}
+                          </span>
+                        )}
+                      </div>
+                    </>
+                  ) : (
+                    <h2 className="text-2xl md:text-3xl font-bold text-white mb-3 group-hover:text-blue-100 transition-colors">
+                      Scopri tutti i nostri eventi
+                    </h2>
+                  )}
                 </div>
                 <div className="flex flex-col items-start md:items-end gap-3">
                   <span className="inline-flex items-center gap-2 text-blue-400 group-hover:text-blue-300 font-medium text-sm transition-colors">
-                    Rivivi l&apos;evento
+                    Vai ai Prossimi Eventi
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" aria-hidden="true" />
                   </span>
                 </div>

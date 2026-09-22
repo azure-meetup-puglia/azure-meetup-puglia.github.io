@@ -252,58 +252,6 @@ const EventsPage: NextPage = () => {
             </ol>
           </nav>
 
-          {/* Featured Event - Global Azure Puglia 2026 */}
-          <section id="featured-event" aria-labelledby="featured-event-title" className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-blue-900 via-purple-900 to-blue-900 border border-blue-700/50">
-            <div className="absolute inset-0 bg-black/20"></div>
-            <div className="absolute top-4 right-4 z-20">
-              <span className="inline-flex items-center gap-1 px-3 py-1 bg-green-500 text-green-950 text-xs font-bold rounded-full uppercase tracking-wide">
-                <Star className="w-3 h-3" aria-hidden="true" />
-                Concluso · Grazie!
-              </span>
-            </div>
-            <div className="relative z-10 p-6 md:p-8 lg:p-10">
-              <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
-                <div className="flex-1">
-                  <span className="inline-block px-3 py-1 bg-blue-600/80 text-white text-xs font-semibold rounded-full mb-4">
-                    Prima Edizione in Puglia
-                  </span>
-                  <h2 id="featured-event-title" className="text-3xl md:text-4xl font-bold text-white mb-3">
-                    Global Azure Puglia 2026
-                  </h2>
-                  <p className="text-blue-200 mb-2 max-w-2xl">
-                    Grazie a tutte e tutti! La prima edizione di Global Azure in Puglia è andata in archivio: una giornata intensa di sessioni, workshop e community.
-                  </p>
-                  <p className="text-blue-200 mb-4 max-w-2xl">
-                    Un grazie speciale a speaker, sponsor, volontari e partecipanti che hanno reso possibile tutto questo. Ci vediamo alla prossima edizione!
-                  </p>
-                  <div className="flex flex-wrap gap-4 mb-6">
-                    <div className="flex items-center gap-2 text-gray-300">
-                      <Calendar className="w-4 h-4 text-blue-400" aria-hidden="true" />
-                      <span className="text-sm">17 Aprile 2026</span>
-                    </div>
-                    <div className="flex items-center gap-2 text-gray-300">
-                      <MapPin className="w-4 h-4 text-green-400" aria-hidden="true" />
-                      <span className="text-sm">Bari, Italia</span>
-                    </div>
-                    <div className="flex items-center gap-2 text-gray-300">
-                      <Users className="w-4 h-4 text-purple-400" aria-hidden="true" />
-                      <span className="text-sm">In Presenza</span>
-                    </div>
-                  </div>
-                </div>
-                <div className="flex flex-col sm:flex-row gap-3">
-                  <Link
-                    href="/global-azure-puglia"
-                    className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-white hover:bg-gray-100 text-gray-900 font-semibold rounded-lg transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-blue-900"
-                  >
-                    Rivivi l&apos;Evento
-                    <ExternalLink className="w-4 h-4" aria-hidden="true" />
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </section>
-
           {/* Upcoming Events */}
           {upcomingEvents.length > 0 ? (
             <section id="upcoming-events" aria-labelledby="upcoming-events-title">
@@ -332,6 +280,30 @@ const EventsPage: NextPage = () => {
               </Link>
             </section>
           )}
+
+          {/* Past Global Azure Puglia 2026 recap - compact */}
+          <section id="featured-event" aria-labelledby="featured-event-title" className="relative overflow-hidden rounded-xl bg-gradient-to-br from-blue-900 via-purple-900 to-blue-900 border border-blue-700/50">
+            <div className="relative z-10 p-4 md:p-5">
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                <div className="flex items-center gap-3">
+                  <span className="inline-flex items-center gap-1 px-2.5 py-1 bg-green-500 text-green-950 text-xs font-bold rounded-full uppercase tracking-wide whitespace-nowrap">
+                    <Star className="w-3 h-3" aria-hidden="true" />
+                    Concluso
+                  </span>
+                  <h2 id="featured-event-title" className="text-lg font-semibold text-white">
+                    Global Azure Puglia 2026
+                  </h2>
+                </div>
+                <Link
+                  href="/global-azure-puglia"
+                  className="inline-flex items-center justify-center gap-2 px-4 py-2 bg-white hover:bg-gray-100 text-gray-900 text-sm font-semibold rounded-lg transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-blue-900 whitespace-nowrap"
+                >
+                  Rivivi l&apos;Evento
+                  <ExternalLink className="w-4 h-4" aria-hidden="true" />
+                </Link>
+              </div>
+            </div>
+          </section>
 
           {/* Past Events - Collapsible Section */}
           {pastEvents.length > 0 && (

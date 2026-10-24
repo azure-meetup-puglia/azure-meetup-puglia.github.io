@@ -2,7 +2,7 @@
  * Events data with JSON-LD Schema.org Event format
  * This data structure is designed to be automatically detected by dev.events
  *
- * Last synced: 2026-09-12T21:33:57.780Z
+ * Last synced: 2026-10-24T10:18:09.546Z
  * Auto-synced from Meetup.com
  */
 
@@ -54,6 +54,42 @@ export interface EventData {
  * Synced from Meetup.com
  */
 export const events: EventData[] = [
+  {
+    "name": "Azure Meetup Puglia 9# - UgoLopez.it - 10 Novembre - Bari (RSVP su EventBrite)",
+    "description": "**🚨🚨**\n**L’evento è gratuito previa registrazione tramite [EventBrite](https://www.eventbrite.it/e/2003814369721/)! (l'RSVP della pagina del Meetup *non è ancora attivo*).**\n**🚨🚨**\n\nSiamo felici di annunciare il nuovo appuntamento di ***Azure Meetup Puglia***!\n\nUnisciti a noi per una serata dedicata all'innovazione!\nSarà un’occasione per incontrarci di persona, parlare, ascoltare le sessioni tecniche proposte da esperti professionisti, scambiare esperienze e approfondire temi come **Cloud, A",
+    "startDate": "2026-11-10T17:30:00+01:00",
+    "endDate": "2026-11-10T20:30:00+01:00",
+    "eventStatus": "EventScheduled",
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "TBD",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "",
+        "addressLocality": "Puglia",
+        "addressRegion": "Puglia",
+        "postalCode": "",
+        "addressCountry": "IT"
+      }
+    },
+    "image": [
+      "https://secure.meetupstatic.com/photos/event/c/4/f/d/clean_527690429.webp"
+    ],
+    "organizer": {
+      "@type": "Organization",
+      "name": "Azure Meetup Puglia",
+      "url": "https://azure-meetup-puglia.github.io/"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.meetup.com/azure-meetup-puglia/events/317101982/",
+      "price": "0",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-10-24"
+    }
+  },
   {
     "name": "Dev Days Lecce - 23 ottobre (RSVP su LUMA)",
     "description": "**🚨🚨**\n**L’evento è gratuito previa registrazione unicamente tramite questo link su [LUMA](https://luma.com/uyyudkfu): [https://luma.com/uyyudkfu](https://luma.com/uyyudkfu) !**\n**🚨🚨**\n\n🚀 **GitHub Copilot Dev Days tornano in Puglia!**\nRitornano a **Lecce** i *GitHub Copilot Dev Days*, l’iniziativa globale *community-led* dedicata all’AI-assisted coding con **GitHub Copilot**.\n\n**Dev Days, cosa sono?**\n✨ Dev Days è un’iniziativa globale, in presenza e guidata dalla community, che si svolge d",

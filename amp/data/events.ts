@@ -2,7 +2,7 @@
  * Events data with JSON-LD Schema.org Event format
  * This data structure is designed to be automatically detected by dev.events
  *
- * Last synced: 2026-10-24T10:18:09.546Z
+ * Last synced: 2026-11-26T16:24:22.197Z
  * Auto-synced from Meetup.com
  */
 
@@ -54,6 +54,42 @@ export interface EventData {
  * Synced from Meetup.com
  */
 export const events: EventData[] = [
+  {
+    "name": "Santa Cloud Day 2027",
+    "description": "Evento della community Global AI Lecce: Santa Cloud Day 2027 (Lecce, Italia).",
+    "startDate": "2026-12-19T09:00:00+01:00",
+    "endDate": "2026-12-19T11:00:00.000Z",
+    "eventStatus": "EventScheduled",
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Lecce, Italia",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "",
+        "addressLocality": "Lecce",
+        "addressRegion": "Puglia",
+        "postalCode": "",
+        "addressCountry": "IT"
+      }
+    },
+    "image": [
+      "https://globalai.community/img/event/51lr4ocv/0b59c5cba2404868b62f9f50d4023360.png?w=600&h=600&mode=pad&format=webp"
+    ],
+    "organizer": {
+      "@type": "Organization",
+      "name": "Global AI Lecce",
+      "url": "https://globalai.community/chapters/lecce/"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://globalai.community/e/51lr4ocv",
+      "price": "0",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-11-26"
+    }
+  },
   {
     "name": "Azure Meetup Puglia 9# - UgoLopez.it - 10 Novembre - Bari (RSVP su EventBrite)",
     "description": "**🚨🚨**\n**L’evento è gratuito previa registrazione tramite [EventBrite](https://www.eventbrite.it/e/2003814369721/)! (l'RSVP della pagina del Meetup *non è ancora attivo*).**\n**🚨🚨**\n\nSiamo felici di annunciare il nuovo appuntamento di ***Azure Meetup Puglia***!\n\nUnisciti a noi per una serata dedicata all'innovazione!\nSarà un’occasione per incontrarci di persona, parlare, ascoltare le sessioni tecniche proposte da esperti professionisti, scambiare esperienze e approfondire temi come **Cloud, A",

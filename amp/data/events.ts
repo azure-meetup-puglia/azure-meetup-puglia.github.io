@@ -2,7 +2,7 @@
  * Events data with JSON-LD Schema.org Event format
  * This data structure is designed to be automatically detected by dev.events
  *
- * Last synced: 2026-11-26T16:24:22.197Z
+ * Last synced: 2026-12-21T14:15:30.886Z
  * Auto-synced from Meetup.com
  */
 
@@ -54,6 +54,42 @@ export interface EventData {
  * Synced from Meetup.com
  */
 export const events: EventData[] = [
+  {
+    "name": "Azure Meetup Puglia 11# - Code Architects (Bari)",
+    "description": "Siamo felici di annunciare il nuovo appuntamento di ***Azure Meetup Puglia***!\n\nUnisciti a noi per una serata dedicata all'innovazione!\nSarà un’occasione per incontrarci di persona, parlare, ascoltare le sessioni tecniche proposte da esperti professionisti, scambiare esperienze e approfondire temi come **Cloud, Azure, Sviluppo e Intelligenza Artificiale**.\n\nL’evento è **gratuito** e nasce dalla collaborazione con \\*\\*[Code Architects ](https://codearchitects.com/)\\*\\*che ringraziamo per l'ospita",
+    "startDate": "2027-01-27T17:30:00+01:00",
+    "endDate": "2027-01-27T20:30:00+01:00",
+    "eventStatus": "EventScheduled",
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "TBD",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "",
+        "addressLocality": "Puglia",
+        "addressRegion": "Puglia",
+        "postalCode": "",
+        "addressCountry": "IT"
+      }
+    },
+    "image": [
+      "https://secure.meetupstatic.com/photos/event/c/4/f/d/clean_527690429.webp"
+    ],
+    "organizer": {
+      "@type": "Organization",
+      "name": "Azure Meetup Puglia",
+      "url": "https://azure-meetup-puglia.github.io/"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://www.meetup.com/azure-meetup-puglia/events/317906626/",
+      "price": "0",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-12-21"
+    }
+  },
   {
     "name": "Santa Cloud Day 2027",
     "description": "Evento della community Global AI Lecce: Santa Cloud Day 2027 (Lecce, Italia).",

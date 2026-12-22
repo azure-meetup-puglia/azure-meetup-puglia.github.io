@@ -2,7 +2,7 @@
  * Events data with JSON-LD Schema.org Event format
  * This data structure is designed to be automatically detected by dev.events
  *
- * Last synced: 2026-12-21T14:15:30.886Z
+ * Last synced: 2026-12-22T13:30:11.587Z
  * Auto-synced from Meetup.com
  */
 
@@ -54,6 +54,42 @@ export interface EventData {
  * Synced from Meetup.com
  */
 export const events: EventData[] = [
+  {
+    "name": "Ignite //localhost - Lecce",
+    "description": "Evento della community Global AI Lecce: Ignite //localhost - Lecce (Lecce, Italia).",
+    "startDate": "2027-02-15T09:00:00+01:00",
+    "endDate": "2027-02-15T11:00:00.000Z",
+    "eventStatus": "EventScheduled",
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Lecce, Italia",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "",
+        "addressLocality": "Lecce",
+        "addressRegion": "Puglia",
+        "postalCode": "",
+        "addressCountry": "IT"
+      }
+    },
+    "image": [
+      "https://globalai.community/img/event/eblog0gb/c2710241a06f41dfa7577076d12cdaf9.png?w=600&h=600&mode=pad&format=webp"
+    ],
+    "organizer": {
+      "@type": "Organization",
+      "name": "Global AI Lecce",
+      "url": "https://globalai.community/chapters/lecce/"
+    },
+    "offers": {
+      "@type": "Offer",
+      "url": "https://globalai.community/e/eblog0gb",
+      "price": "0",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/InStock",
+      "validFrom": "2026-12-22"
+    }
+  },
   {
     "name": "Azure Meetup Puglia 11# - Code Architects (Bari)",
     "description": "Siamo felici di annunciare il nuovo appuntamento di ***Azure Meetup Puglia***!\n\nUnisciti a noi per una serata dedicata all'innovazione!\nSarà un’occasione per incontrarci di persona, parlare, ascoltare le sessioni tecniche proposte da esperti professionisti, scambiare esperienze e approfondire temi come **Cloud, Azure, Sviluppo e Intelligenza Artificiale**.\n\nL’evento è **gratuito** e nasce dalla collaborazione con \\*\\*[Code Architects ](https://codearchitects.com/)\\*\\*che ringraziamo per l'ospita",
